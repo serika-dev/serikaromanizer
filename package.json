@@ -1,5 +1,5 @@
 {
-  "name": "omni-romanizer",
+  "name": "serikaromanizer",
   "version": "2.0.0",
   "description": "Insane zero-dependency, FOSS, TypeScript universal romanizer for Japanese, Korean, Hindi, and more.",
   "main": "dist/index.js",
