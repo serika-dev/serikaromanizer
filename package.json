@@ -1,9 +1,17 @@
 {
   "name": "serikaromanizer",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Insane zero-dependency, FOSS, TypeScript universal romanizer for Japanese, Korean, Hindi, and more.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serika-dev/serikaromanizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/serika-dev/serikaromanizer/issues"
+  },
+  "homepage": "https://github.com/serika-dev/serikaromanizer#readme",
   "scripts": {
     "build": "tsc",
     "test": "npx ts-node src/test.ts",
